@@ -97,7 +97,7 @@ runs:
   using: composite
   steps:
     - id: publish
-      uses: mr0b0t0/plinth/publish@dcf9c80cad2c6605c2d18fa357a7c54e086871ba # v0.8.0
+      uses: mr0b0t0/plinth/publish@2bee72e3401f297e71efce4e92ada579b8f134d4 # v0.9.0
       with:
         token: ${{ inputs.token }}
         path: ${{ inputs.path }}
